@@ -1,2 +1,1 @@
-# academy-mcp
-Academy MCP project repository.
+Hi, this is my Academy MCP project.
